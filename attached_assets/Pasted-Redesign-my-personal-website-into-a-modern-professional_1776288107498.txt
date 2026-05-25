@@ -1,0 +1,99 @@
+Redesign my personal website into a modern, professional portfolio focused on getting hired as a Production Manager or Web Operations specialist.
+
+Brand Identity:
+- Strong, confident, minimal design
+- Dark theme based on the following palette:
+
+Colors:
+- Primary Background: #1F2937
+- Secondary Background: #111827
+- Accent: #3B82F6
+- Text Primary: #F9FAFB
+- Text Secondary: #9CA3AF
+- Borders/Subtle: #374151
+
+Typography:
+- Clean, modern, highly readable fonts (Inter, Roboto, or Raleway)
+- Prioritize accessibility and mobile readability
+
+Design Style:
+- Sharp, professional, and minimal
+- No flashy animations or gimmicks
+- Focus on clarity, spacing, and hierarchy
+- Incorporate a stag/deer logo as a strong visual identity element
+
+Navigation:
+- Home
+- Experience
+- Projects
+- Skills
+- Media
+- Contact
+- Optional: Resume download button
+
+Homepage Structure:
+
+1. Hero Section (NO image slider):
+- Name: Travis Buck
+- Headline: “Production Manager | Web & Digital Operations”
+- Subheadline: “20+ years building, managing, and optimizing websites, marketing systems, and production workflows.”
+- CTA buttons:
+   - View Experience
+   - Contact Me
+
+2. Proof Section:
+- Replace client logos with credibility points:
+   - 20+ years experience
+   - Former web agency owner
+   - Production and operations leadership
+   - WordPress and digital systems expert
+
+3. Experience Preview:
+- Short summaries of:
+   - Production Manager role
+   - Agency owner experience
+- Focus on achievements and systems built
+
+4. Featured Projects:
+- 3–5 projects
+- Each includes:
+   - Title
+   - Short description
+   - Outcome or impact
+
+5. Skills Section:
+- WordPress (Expert)
+- Google Analytics
+- HubSpot CRM
+- Digital automation tools
+- Project and production management
+
+6. Featured In Section:
+- Display podcasts, interviews, or media mentions
+- Use simple cards or logos
+- Include a “View All Media” link
+
+7. Testimonials:
+- Short, clean quotes
+- Keep them concise and readable
+
+8. Contact Section:
+- Simple contact form
+- Email and LinkedIn
+
+Media Page:
+- Grid or list of:
+   - Podcast appearances
+   - Interviews
+   - Press mentions
+- Each item includes title, short description, and link
+
+Technical Requirements:
+- Mobile-first responsive design
+- Fast loading
+- Clean HTML/CSS (or React if needed)
+- Easy to update content
+- No image sliders
+
+Goal:
+Create a clean, high-converting personal website that positions Travis Buck as an experienced, reliable Production Manager and web expert who is ready to be hired immediately.
